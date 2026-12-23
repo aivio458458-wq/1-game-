@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2563EB" />
+  <meta name="description" content="WonderKids AI — Learn, Play, Explore &amp; Create across 8 colorful educational game worlds with 1,000 open procedural levels per game." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="WonderKids AI" />
+  <title>WonderKids AI — Learn • Play • Explore • Create</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Decorative animated background surrounding the desktop smartphone frame -->
+  <div class="desktop-backdrop" aria-hidden="true">
+    <div class="backdrop-blob blob-1"></div>
+    <div class="backdrop-blob blob-2"></div>
+    <div class="backdrop-blob blob-3"></div>
+    <div class="desktop-tagline">
+      <img src="./assets/icon-192.png" alt="" class="desktop-tagline-icon" />
+      <span><strong>WonderKids AI</strong> • Learn • Play • Explore • Create</span>
+    </div>
+  </div>
+
+  <!-- Mobile-sized portrait game frame (390x844 reference, max 430x900 on desktop, full screen on phones) -->
+  <div class="phone-shell" id="phone-shell">
+    <div class="phone-notch" aria-hidden="true"></div>
+
+    <!-- Offline / install status banner inside the frame -->
+    <div class="status-toast" id="status-toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Dynamic screen root -->
+    <main class="app-screen" id="app-root" tabindex="-1">
+      <noscript>
+        <div style="padding:24px;text-align:center;font-family:sans-serif;">
+          <h1>WonderKids AI</h1>
+          <p>Please enable JavaScript to play all 48 educational games and 1,000 levels per game.</p>
+        </div>
+      </noscript>
+    </main>
+
+    <!-- Bottom navigation bar (visible on main hub screens) -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Primary navigation">
+      <button type="button" class="nav-btn active" data-nav="home" aria-label="Home">
+        <span class="nav-icon" aria-hidden="true">🏠</span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button type="button" class="nav-btn" data-nav="worlds" aria-label="Learning Worlds">
+        <span class="nav-icon" aria-hidden="true">🌍</span>
+        <span class="nav-label">Worlds</span>
+      </button>
+      <button type="button" class="nav-btn" data-nav="awards" aria-label="Achievements">
+        <span class="nav-icon" aria-hidden="true">🏆</span>
+        <span class="nav-label">Awards</span>
+      </button>
+      <button type="button" class="nav-btn" data-nav="settings" aria-label="Settings">
+        <span class="nav-icon" aria-hidden="true">⚙️</span>
+        <span class="nav-label">Settings</span>
+      </button>
+    </nav>
+
+    <!-- Modal container for Pause & Parent Gate -->
+    <div class="modal-overlay" id="modal-overlay" hidden></div>
+  </div>
+
+  <!-- Main ES module entry point -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

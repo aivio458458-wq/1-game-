@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WonderKids AI — Redirecting...</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, #dbeafe, #eff6ff, #fff8e6);
+      color: #132238;
+      text-align: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 360px;
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 28px 22px;
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.16);
+      border: 3px solid #bfdbfe;
+    }
+    a.btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 24px;
+      border-radius: 18px;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 5px 0 #1a47b5;
+    }
+  </style>
+  <script>
+    // Safely redirect back to the app root under any GitHub Pages subpath
+    (function () {
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      // Keep repo subpath on username.github.io/<repo>/... if present
+      var isProjectSite = window.location.hostname.endsWith('.github.io') && parts.length > 0;
+      var target = isProjectSite ? '/' + parts[0] + '/index.html' : './index.html';
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <div class="card">
+    <div style="font-size: 52px;">🦉⭐</div>
+    <h1 style="margin: 8px 0 4px;">Oops! Wrong Cloud</h1>
+    <p style="margin: 0; color: #526580;">Taking you back to WonderKids AI...</p>
+    <a class="btn" href="./index.html">Back to WonderKids AI</a>
+  </div>
+</body>
+</html>

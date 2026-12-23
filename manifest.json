@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "WonderKids AI",
+  "short_name": "WonderKids",
+  "description": "Learn, play, explore, and create across 8 colorful educational game worlds with 1,000 open procedural levels per game.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2563EB",
+  "background_color": "#EFF6FF",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
