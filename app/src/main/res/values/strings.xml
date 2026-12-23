@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WonderKids AI</string>
+    <string name="app_tagline">Learn • Play • Explore • Create</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_worlds">Worlds</string>
+    <string name="nav_awards">Awards</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_mascot">Sunny the WonderKids Explorer mascot</string>
+    <string name="cd_world_banner">WonderKids learning world illustration</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_sound_on">Sound enabled</string>
+    <string name="cd_sound_off">Sound muted</string>
+    <string name="cd_bookmark">Toggle favorite</string>
+    <string name="cd_restart">Restart level</string>
+    <string name="cd_pause">Pause game</string>
+</resources>

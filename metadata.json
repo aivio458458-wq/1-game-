@@ -1,0 +1,6 @@
+{
+  "name": "WonderKids AI",
+  "description": "Learn, play, explore, and create across 8 educational game worlds with 1000 procedural levels per game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
